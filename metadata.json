@@ -1,0 +1,6 @@
+{
+  "name": "LOOP",
+  "description": "LOOP transforms long-form videos into professionally edited short-form videos using AI. Create once. Stay everywhere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
